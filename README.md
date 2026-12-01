@@ -39,6 +39,7 @@ LangChain
 LangGraph
 RAG
 Generative AI
+Agentic AI
 ```
 
 ⚡ Fun fact:
